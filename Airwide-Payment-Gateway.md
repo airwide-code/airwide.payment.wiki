@@ -10,3 +10,5 @@ https://github.com/stripe/stripe-payments-demo/tree/master/server/node
 https://github.com/adrienverge/localstripe
 - no server
 https://medium.com/startup-grind/use-stripe-without-a-back-end-server-in-less-than-5-minutes-d96f9883c51a
+- stripe engineering
+https://stripe.com/blog/engineering
