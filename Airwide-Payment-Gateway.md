@@ -3,3 +3,9 @@ Fork
 https://stripe.com/docs/api#intro
 - core
 https://github.com/stripe/stripe-go
+- store
+https://github.com/stripe/stripe-payments-demo
+- server
+https://github.com/stripe/stripe-payments-demo/tree/master/server/node
+- no server
+https://medium.com/startup-grind/use-stripe-without-a-back-end-server-in-less-than-5-minutes-d96f9883c51a
